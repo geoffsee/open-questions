@@ -26,8 +26,8 @@
 	"devDependencies": {
 		"@actions/core": "^3.0.1",
 		"@actions/exec": "^3.0.0",
-		"@biomejs/biome": "2.6.8",
-		"@types/node": "^26.6.6",
+		"@biomejs/biome": "2.6.9",
+		"@types/node": "^26.6.11",
 		"@vercel/ncc": "^0.45.0"
 	},
 	"overrides": {
