@@ -17,7 +17,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Isolate main (sync) from master (deploy) so the master run is not cancelled.
+  group: pages-${{ github.ref_name }}
   cancel-in-progress: true
 
 jobs:
