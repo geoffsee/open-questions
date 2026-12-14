@@ -20,27 +20,27 @@
 	},
 	"dependencies": {
 		"@universal-middleware/core": "^0.7.2",
-		"@vikejs/h3": "^0.4.1",
-		"h3": "~2.0.8",
-		"marked": "^18.4.0",
+		"@vikejs/h3": "^0.4.2",
+		"h3": "~2.1.0",
+		"marked": "^18.4.1",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
 		"telefunc": "^0.4.1",
-		"vike": "0.4.271",
-		"vike-react": "^0.6.33",
-		"vike-react-chakra": "^1.0.4"
+		"vike": "0.5.1",
+		"vike-react": "^0.6.35",
+		"vike-react-chakra": "^1.0.5"
 	},
 	"devDependencies": {
-		"@anthropic-ai/claude-agent-sdk": "^0.3.336",
-		"@anthropic-ai/sdk": "^1.17.0",
+		"@anthropic-ai/claude-agent-sdk": "^0.3.345",
+		"@anthropic-ai/sdk": "^1.20.0",
 		"@types/bun": "^1.4.5",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^6.3.1",
 		"linkedom": "^0.18.15",
-		"playwright": "^1.65.2",
+		"playwright": "^1.66.0",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.1"
+		"vite": "^8.4.2"
 	},
 	"type": "module"
 }
