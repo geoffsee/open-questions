@@ -14,7 +14,7 @@
 	},
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "^1.32.2",
-		"hono": "^4.13.23",
+		"hono": "^5.0.1",
 		"wrangler": "^4.173.1",
 		"zod": "^4.6.7"
 	},
