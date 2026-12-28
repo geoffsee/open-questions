@@ -116,9 +116,13 @@ function messagesApiComplete(client: Anthropic): Complete {
 			messages: [{ role: "user", content: userPrompt }],
 		});
 		if (response.stop_reason === "refusal") {
-			throw new Error(
-				`Request refused (${response.stop_details?.category ?? "unknown"})`,
-			);
+			// SDK 1.25 made beta stop_details a union; only refusals carry category.
+			const stopDetails = response.stop_details;
+			const category =
+				stopDetails && "category" in stopDetails
+					? stopDetails.category
+					: undefined;
+			throw new Error(`Request refused (${category ?? "unknown"})`);
 		}
 		// Thinking blocks precede the answer, so find the text block.
 		const block = response.content.find((b) => b.type === "text");
