@@ -21,8 +21,8 @@
 	"dependencies": {
 		"@universal-middleware/core": "^0.7.3",
 		"@vikejs/h3": "^0.4.3",
-		"h3": "~2.1.1",
-		"marked": "^18.4.2",
+		"h3": "~2.1.2",
+		"marked": "^18.4.4",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
 		"telefunc": "^0.4.2",
@@ -31,16 +31,16 @@
 		"vike-react-chakra": "^1.0.5"
 	},
 	"devDependencies": {
-		"@anthropic-ai/claude-agent-sdk": "^0.3.352",
-		"@anthropic-ai/sdk": "^1.22.0",
-		"@types/bun": "^1.4.5",
+		"@anthropic-ai/claude-agent-sdk": "^0.3.358",
+		"@anthropic-ai/sdk": "^1.25.0",
+		"@types/bun": "^1.5.0",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
-		"@vitejs/plugin-react": "^6.3.1",
+		"@vitejs/plugin-react": "^6.4.0",
 		"linkedom": "^0.18.15",
 		"playwright": "^1.66.1",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.4"
+		"vite": "^8.4.6"
 	},
 	"type": "module"
 }
